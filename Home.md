@@ -15,3 +15,5 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 * 事件與互動機制 [Event and Interaction](https://github.com/assistantor/icg2020_final/wiki/Event-and-Interaction)  
 * 訊息介面 [Message and UI](https://github.com/assistantor/icg2020_final/wiki/Message-and-UI)  
 * 程式架構 [Structure](https://github.com/assistantor/icg2020_final/wiki/Structure)  
+
+![](https://github.com/r09521516/icg2021_final/blob/e213a93208c2d08910e97990e82f7605523c2fcf/gif/homeee.gif)
