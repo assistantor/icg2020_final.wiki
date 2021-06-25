@@ -1,0 +1,50 @@
+# 開始介面
+
+### Start menu
+  
+<img src="https://github.com/r09521516/icg2021_final/blob/de507c6060e59ba2abe7f0a37334528c35a4b9a5/gif/startimg.png" width="540" height="300"/> 
+  
+> Bottoms  
+> * Start  
+>> Start game scene
+> * Setting  
+>> Go to setting menu
+> * Quit  
+>> End game
+
+<img src="https://github.com/r09521516/icg2021_final/blob/de507c6060e59ba2abe7f0a37334528c35a4b9a5/gif/startgame.gif" width="540" height="300"/> 
+
+### Setting menu
+
+<img src="https://github.com/r09521516/icg2021_final/blob/de507c6060e59ba2abe7f0a37334528c35a4b9a5/gif/startset.png" width="540" height="300"/>
+
+> * Game Time  
+>> Sliding area  
+>> On Value Changed -> Set game time
+>
+> * Map Navigation  
+>> Toggle
+>> On Value Changed -> Set game navigation
+>
+> * Special Case  
+>> Toggle
+>> On Value Changed -> Set game case
+>
+> * Language  
+>> Dropdown  
+>>> English  
+>>> Traditional Chinese   
+>>> Japanese  
+>
+> * Back Bottom
+>> On Click -> Back to start menu
+  
+<img src="https://github.com/r09521516/icg2021_final/blob/de507c6060e59ba2abe7f0a37334528c35a4b9a5/gif/startlang.gif" width="540" height="300"/>
+
+
+***
+  
+>  [Back to Top](https://github.com/assistantor/icg2020_final/wiki/Start-Scene#開始介面)
+>   
+>> 介面設計：陳皇佐  
+>> 撰寫人：許苡蕾、陳皇佐
