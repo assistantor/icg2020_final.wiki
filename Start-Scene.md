@@ -9,8 +9,8 @@
 >> Start game scene
 > * Setting  
 >> Go to setting menu
-> * Quit  
->> End game
+> * Language  
+>> Dropdown -> Change English / Chinese-Td / Japanese
 
 <img src="https://github.com/r09521516/icg2021_final/blob/6082fbfe8cf62857bf80dae0362d31b3e9e8a500/gif/newuistart.gif" width="540" height="320"/> 
 
@@ -18,25 +18,19 @@
 
 <img src="https://github.com/r09521516/icg2021_final/blob/70cca030a7bcb514cafaa54cecc865369f57102e/gif/newuisetting.gif" width="540" height="320"/>
 
-> * Game Time  
+> * 遊戲時間  
 >> Sliding area  
 >> On Value Changed -> Set game time
 >
-> * Map Navigation  
->> Toggle
->> On Value Changed -> Set game navigation
+> * 生成速率  
+>> Sliding area
+>> On Value Changed -> Set speed of carrot production
 >
-> * Special Case  
+> * 黃金蘿蔔  
 >> Toggle
 >> On Value Changed -> Set game case
 >
-> * Language  
->> Dropdown  
->>> English  
->>> Traditional Chinese   
->>> Japanese  
->
-> * Back Bottom
+> * 返回
 >> On Click -> Back to start menu
   
 <img src="https://github.com/r09521516/icg2021_final/blob/6082fbfe8cf62857bf80dae0362d31b3e9e8a500/gif/newuilang.gif" width="540" height="320"/>
