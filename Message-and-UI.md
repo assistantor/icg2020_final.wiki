@@ -56,4 +56,5 @@
   
 >  [Back to Top](https://github.com/assistantor/icg2020_final/wiki/Message-and-UI#介面)
 >   
->> 撰寫人：許苡蕾 
+>> 撰寫人：許苡蕾、陳皇佐
+ 
