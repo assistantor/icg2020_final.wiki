@@ -44,7 +44,7 @@
   
 <img src="https://github.com/r09521516/icg2021_final/blob/6082fbfe8cf62857bf80dae0362d31b3e9e8a500/gif/newuilang.gif" width="540" height="320"/>
 
-### * 遊戲介面 --> [Message and UI](https://github.com/assistantor/icg2020_final/wiki/SMessage-and-UI)
+### * 遊戲介面 --> [Message and UI](https://github.com/assistantor/icg2020_final/wiki/Message-and-UI)
 
 ***
   
