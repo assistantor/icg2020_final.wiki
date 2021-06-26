@@ -8,8 +8,9 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 
 ***
 
-[檔案雲端](https://drive.google.com/drive/u/1/folders/1OoFzWfw-6lu7A2QhDmDmANY0LHr9b9Oo)
-[遊戲連結](https://homepage.ntu.edu.tw/~b06501064/icg_final_export/)
+## [檔案雲端](https://drive.google.com/drive/u/1/folders/1OoFzWfw-6lu7A2QhDmDmANY0LHr9b9Oo)
+
+## [遊戲連結](https://homepage.ntu.edu.tw/~b06501064/icg_final_export/)
 
 ### 頁面連結 
 * 開始介面 [Start Scene](https://github.com/assistantor/icg2020_final/wiki/Start-Scene)
