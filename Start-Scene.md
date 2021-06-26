@@ -8,9 +8,11 @@
 > * Start  
 >> Start game scene
 > * Setting  
->> Go to setting menu
+>> Go to setting menu  
+>  
+> Dropdown  
 > * Language  
->> Dropdown -> Change English / Chinese-Td / Japanese
+>> Change English / Chinese-Td / Japanese
 
 <img src="https://github.com/r09521516/icg2021_final/blob/6082fbfe8cf62857bf80dae0362d31b3e9e8a500/gif/newuistart.gif" width="540" height="320"/> 
 
@@ -23,8 +25,8 @@
 >> On Value Changed -> Set game time
 >
 > * 生成速率  
->> Sliding area
->> On Value Changed -> Set speed of carrot production
+>> Sliding area  
+>> On Value Changed -> Set speed of carrot production  
 >  
 > * 黃金蘿蔔    
 >> Toggle  
@@ -42,6 +44,7 @@
   
 <img src="https://github.com/r09521516/icg2021_final/blob/6082fbfe8cf62857bf80dae0362d31b3e9e8a500/gif/newuilang.gif" width="540" height="320"/>
 
+### * 遊戲介面 --> [Message and UI](https://github.com/assistantor/icg2020_final/wiki/SMessage-and-UI)
 
 ***
   
