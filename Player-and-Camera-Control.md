@@ -6,6 +6,7 @@
 * ← (LeftArrow) ： 向左轉
 * → (RightArrow)： 向右轉
 * R ： 返回初始位置
+* M ： 開啟/關閉大地圖
 
 <img src="https://github.com/r09521516/icg2021_final/blob/3a9110c96f1eebee4b7f6c4381fcce1aa80d2c30/gif/carcontrol.gif" width="400" height="238"/>
 
@@ -52,4 +53,4 @@
   
 >  [Back to Top](https://github.com/assistantor/icg2020_final/wiki/Player-and-Camera-Control#玩家控制)
 >   
->> 撰寫人：許苡蕾 
+>> 撰寫人：許苡蕾
