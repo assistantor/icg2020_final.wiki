@@ -25,12 +25,19 @@
 > * 生成速率  
 >> Sliding area
 >> On Value Changed -> Set speed of carrot production
+>  
+> * 黃金蘿蔔    
+>> Toggle  
+>> On Value Changed -> Set game case  
+>  
+> * 最高分顯示
 >
-> * 黃金蘿蔔  
->> Toggle
->> On Value Changed -> Set game case
->
-> * 返回
+> * 重設最高分  
+>> Bottom
+>> On Click -> Reset highest score  
+>  
+> * 返回  
+>> Bottom  
 >> On Click -> Back to start menu
   
 <img src="https://github.com/r09521516/icg2021_final/blob/6082fbfe8cf62857bf80dae0362d31b3e9e8a500/gif/newuilang.gif" width="540" height="320"/>
