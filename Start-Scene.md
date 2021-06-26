@@ -16,7 +16,7 @@
 
 ### Setting menu
 
-<img src="https://github.com/r09521516/icg2021_final/blob/70cca030a7bcb514cafaa54cecc865369f57102e/gif/newui.png" width="540" height="300"/>
+<img src="https://github.com/r09521516/icg2021_final/blob/70cca030a7bcb514cafaa54cecc865369f57102e/gif/newuisetting.gif" width="540" height="300"/>
 
 > * Game Time  
 >> Sliding area  
