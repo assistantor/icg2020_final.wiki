@@ -12,7 +12,7 @@
 > * Quit  
 >> End game
 
-<img src="https://github.com/r09521516/icg2021_final/blob/de507c6060e59ba2abe7f0a37334528c35a4b9a5/gif/startgame.gif" width="540" height="300"/> 
+<img src="https://github.com/r09521516/icg2021_final/blob/6082fbfe8cf62857bf80dae0362d31b3e9e8a500/gif/newuistart.gif" width="540" height="300"/> 
 
 ### Setting menu
 
@@ -39,7 +39,7 @@
 > * Back Bottom
 >> On Click -> Back to start menu
   
-<img src="https://github.com/r09521516/icg2021_final/blob/de507c6060e59ba2abe7f0a37334528c35a4b9a5/gif/startlang.gif" width="540" height="300"/>
+<img src="https://github.com/r09521516/icg2021_final/blob/6082fbfe8cf62857bf80dae0362d31b3e9e8a500/gif/newuilang.gif" width="540" height="300"/>
 
 
 ***
