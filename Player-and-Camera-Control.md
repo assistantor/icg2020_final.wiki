@@ -7,6 +7,7 @@
 * → (RightArrow)： 向右轉
 * R ： 返回初始位置
 * M ： 開啟/關閉大地圖
+* Esc ： 遊戲暫停(打開暫停選單)
 
 <img src="https://github.com/r09521516/icg2021_final/blob/3a9110c96f1eebee4b7f6c4381fcce1aa80d2c30/gif/carcontrol.gif" width="400" height="238"/>
 
