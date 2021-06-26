@@ -2,7 +2,7 @@
 
 ### Start menu
   
-<img src="https://github.com/r09521516/icg2021_final/blob/de507c6060e59ba2abe7f0a37334528c35a4b9a5/gif/startimg.png" width="540" height="300"/> 
+<img src="https://github.com/r09521516/icg2021_final/blob/70cca030a7bcb514cafaa54cecc865369f57102e/gif/newui.png" width="540" height="300"/> 
   
 > Bottoms  
 > * Start  
@@ -16,7 +16,7 @@
 
 ### Setting menu
 
-<img src="https://github.com/r09521516/icg2021_final/blob/de507c6060e59ba2abe7f0a37334528c35a4b9a5/gif/startset.png" width="540" height="300"/>
+<img src="https://github.com/r09521516/icg2021_final/blob/70cca030a7bcb514cafaa54cecc865369f57102e/gif/newui.png" width="540" height="300"/>
 
 > * Game Time  
 >> Sliding area  
