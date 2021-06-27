@@ -52,7 +52,7 @@
 
 ![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Golden_Carrot.png)
 
-　　為生成蘿蔔時機率(4%)發生，觸發黃金蘿蔔後給予額外遊戲時間30秒，並在15秒內將蘿蔔生成速率變為每秒生成1個。
+　　若在選單中勾選黃金蘿蔔(Special Carrot)，則在生成蘿蔔時機率以(4%)生成，觸發黃金蘿蔔後給予額外遊戲時間30秒，並在15秒內將蘿蔔生成速率變為每秒生成1個。
 
 　　每個黃金蘿蔔給予50分。
 
