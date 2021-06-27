@@ -11,7 +11,8 @@
 >>> * [CityGameScene](https://github.com/assistantor/icg2020_final/wiki/Code#CityGameScene)
 >>> * [GameUI](https://github.com/assistantor/icg2020_final/wiki/Code#GameUI)
 >>> * [Timer](https://github.com/assistantor/icg2020_final/wiki/Code#Timer)
->> ##### [PlarerControl](https://github.com/assistantor/icg2020_final/wiki/Code#PlarerControl)
+>> 
+>> [PlarerControl](https://github.com/assistantor/icg2020_final/wiki/Code#PlarerControl)
 >> ##### Entity
 >>> * [PrimitivesGenerator](https://github.com/assistantor/icg2020_final/wiki/Code#PrimitivesGenerator)
 >>> * [ManEntity](https://github.com/assistantor/icg2020_final/wiki/Code#ManEntity)
