@@ -1,5 +1,7 @@
 # 標題介面 (Title)
 
+背景來自模型截圖。標題字樣來自字體Bauhaus 93與文字藝術師。
+
 ### Start menu
   
 <img src="https://github.com/r09521516/icg2021_final/blob/70cca030a7bcb514cafaa54cecc865369f57102e/gif/newui.png" width="540" height="320"/> 
