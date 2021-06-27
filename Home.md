@@ -16,12 +16,12 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 
 ### 頁面連結 
 * 開始介面 [Start Scene](https://github.com/assistantor/icg2020_final/wiki/Start-Scene)
+* 遊戲介面 [Game Scene](https://github.com/assistantor/icg2020_final/wiki/Game-Scene)
+* 語言設定 [Language Setting](https://github.com/assistantor/icg2020_final/wiki/Language-Setting)
 * 地圖模型 [Map Design](https://github.com/assistantor/icg2020_final/wiki/Map-Design)  
 * 玩家與鏡頭控制 [Player and Camera Control](https://github.com/assistantor/icg2020_final/wiki/Player-and-Camera-Control)  
-* 事件與互動機制 [Event and Interaction](https://github.com/assistantor/icg2020_final/wiki/Event-and-Interaction)  
-* 訊息介面 [Message and UI](https://github.com/assistantor/icg2020_final/wiki/Message-and-UI)  
+* 事件與互動機制 [Event and Interaction](https://github.com/assistantor/icg2020_final/wiki/Event-and-Interaction)    
 * 程式架構 [Structure](https://github.com/assistantor/icg2020_final/wiki/Structure)  
-* 語言設定 [Language Setting](https://github.com/assistantor/icg2020_final/wiki/Language-Setting)
   
 ### 遊戲截圖
 
