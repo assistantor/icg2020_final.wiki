@@ -8,6 +8,8 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 
 ***
 
+![](https://github.com/r09521516/icg2021_final/blob/e213a93208c2d08910e97990e82f7605523c2fcf/gif/homeee.gif)
+
 ## [檔案雲端](https://drive.google.com/drive/u/1/folders/1OoFzWfw-6lu7A2QhDmDmANY0LHr9b9Oo)
 
 ## [遊戲連結](https://homepage.ntu.edu.tw/~b06501064/icg_final_export/)
@@ -19,5 +21,16 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 * 事件與互動機制 [Event and Interaction](https://github.com/assistantor/icg2020_final/wiki/Event-and-Interaction)  
 * 訊息介面 [Message and UI](https://github.com/assistantor/icg2020_final/wiki/Message-and-UI)  
 * 程式架構 [Structure](https://github.com/assistantor/icg2020_final/wiki/Structure)  
+* 語言設定 [Language Setting](https://github.com/assistantor/icg2020_final/wiki/Language-Setting)
+  
+### 遊戲截圖
 
-![](https://github.com/r09521516/icg2021_final/blob/e213a93208c2d08910e97990e82f7605523c2fcf/gif/homeee.gif)
+![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Hightlight_1.png)
+
+![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Hightlight_2.png)
+
+![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Hightlight_3.png)
+
+![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Hightlight_4.png)
+
+
