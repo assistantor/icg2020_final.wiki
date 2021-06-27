@@ -12,6 +12,8 @@
 
 ![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Game_Ending_Jp.png)
 
+![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Game_Ending_En.png)
+
 其中，由於若未指定字型則無法正常顯示中、日文，故另使用GenYoGothic字型。
 
 ### 跨場景傳遞語言設定
@@ -24,7 +26,7 @@
 ![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Language_Setting_1.png)
 
 
-* 事件訊息：
+* [事件](https://github.com/assistantor/icg2020_final/wiki/Event-and-Interaction)訊息：
 在Script內根據語言進行調整。
 
 
