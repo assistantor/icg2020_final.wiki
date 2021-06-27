@@ -90,12 +90,20 @@
 即時呈現玩家至外送起點或目的地之距離。
 
 
-### * 地圖戳記
+### 大地圖
+
+按下M進行展開/關閉。顯示整個城市的地圖，地圖上紅標為玩家，黃標為目標食物地等，外送起點、目的地亦會呈現於此。
+
+* 地圖戳記 (MapPoint)
   
 <img src="https://github.com/r09521516/icg2021_final/blob/0fa35bcc98d544a45ff1014c03029ae266a5a7da/gif/uieatfood.gif" width="500" height="270"/>  
 <img src="https://github.com/r09521516/icg2021_final/blob/0fa35bcc98d544a45ff1014c03029ae266a5a7da/gif/uimappoint.gif" width="190" height="270"/>  
   
-設置於 玩家/目標食物/外送起點或目的地 之正上方高空處  
+設置於 玩家/目標食物/外送起點或目的地 之正上方高空處。
+
+其中 目標食物/外送起點或目的地 ，分為兩層進行設置。將一層設於MapPoint，僅呈現在大地圖上。另一層不做特殊設定，使其在小地圖也能呈現。
+
+如此調整讓兩個比例不同的地圖上能以相應的大小呈現。
 
 > Mesh Renderer  
 > Remove collider  
