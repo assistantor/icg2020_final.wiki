@@ -12,7 +12,7 @@
 >>> * [GameUI](https://github.com/assistantor/icg2020_final/wiki/Code#GameUI)
 >>> * [Timer](https://github.com/assistantor/icg2020_final/wiki/Code#Timer)
 >> 
->> [PlarerControl](https://github.com/assistantor/icg2020_final/wiki/Code#PlarerControl)
+>> [PlayerControl](https://github.com/assistantor/icg2020_final/wiki/Code#PlayerControl)
 >> ##### Entity
 >>> * [PrimitivesGenerator](https://github.com/assistantor/icg2020_final/wiki/Code#PrimitivesGenerator)
 >>> * [ManEntity](https://github.com/assistantor/icg2020_final/wiki/Code#ManEntity)
