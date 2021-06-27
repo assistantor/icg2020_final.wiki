@@ -22,6 +22,7 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 * 玩家與鏡頭控制 [Player and Camera Control](https://github.com/assistantor/icg2020_final/wiki/Player-and-Camera-Control)  
 * 事件與互動機制 [Event and Interaction](https://github.com/assistantor/icg2020_final/wiki/Event-and-Interaction)    
 * 程式架構 [Structure](https://github.com/assistantor/icg2020_final/wiki/Structure)  
+* 程式碼[Code](https://github.com/assistantor/icg2020_final/wiki/Code)
   
 ### 遊戲截圖
 
@@ -32,5 +33,7 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 ![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Hightlight_3.png)
 
 ![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Hightlight_4.png)
+
+![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Hightlight_5.png)
 
 
