@@ -1,6 +1,5 @@
 # 事件與互動機制
 
-
 ![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Structure.png)
 
 ***
