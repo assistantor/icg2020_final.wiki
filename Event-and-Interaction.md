@@ -2,6 +2,8 @@
 
 ***
 
+![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Structure.png)
+
 
 # 開始介面
 
