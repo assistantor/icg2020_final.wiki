@@ -130,7 +130,7 @@
 
 ***
   
->  [Back to Top](https://github.com/assistantor/icg2020_final/wiki/Message-and-UI#介面總覽)
+>  [Back to Top](https://github.com/assistantor/icg2020_final/wiki/Game-Scene#介面總覽)
 >   
 >> 撰寫人：許苡蕾、陳皇佐
  
