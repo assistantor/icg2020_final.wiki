@@ -2,6 +2,8 @@
 
 * 本頁面僅貼上除Mapbox外各Script之程式碼。
 
+![](https://github.com/assistantor/icg2020_final/blob/master/screenshot/Structure.png)
+
 > ### Start Scene
 >> * [StartGameUI](https://github.com/assistantor/icg2020_final/wiki/Code#StartGameUI)
 >
